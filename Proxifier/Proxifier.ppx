@@ -18,11 +18,6 @@
 		<HttpProxiesSupport enabled="false" />
 	</Options>
 	<ProxyList>
-		<Proxy id="100" type="HTTPS">
-			<Options>48</Options>
-			<Port>8080</Port>
-			<Address>127.0.0.1</Address>
-		</Proxy>
 		<Proxy id="101" type="SOCKS5">
 			<Options>48</Options>
 			<Port>10808</Port>
@@ -43,18 +38,33 @@
 		</Rule>
 		<Rule enabled="true">
 			<Action type="Proxy">101</Action>
-			<Applications>Steam.exe</Applications>
+			<Applications>Steam.exe;steamwebhelper.exe</Applications>
 			<Name>Steam</Name>
 		</Rule>
 		<Rule enabled="true">
 			<Action type="Proxy">101</Action>
-			<Applications>steamwebhelper.exe</Applications>
-			<Name>steamwebhelper</Name>
+			<Applications>SocialClubHelper.exe</Applications>
+			<Name>Rockstar Games</Name>
 		</Rule>
 		<Rule enabled="true">
-			<Action type="Direct" />
-			<Applications>java.exe</Applications>
-			<Name>java</Name>
+			<Action type="Proxy">101</Action>
+			<Applications>Session.exe</Applications>
+			<Name>Session</Name>
+		</Rule>
+		<Rule enabled="true">
+			<Action type="Proxy">101</Action>
+			<Applications>Dropbox.exe</Applications>
+			<Name>Dropbox</Name>
+		</Rule>
+		<Rule enabled="true">
+			<Action type="Proxy">101</Action>
+			<Applications>MEGAsync.exe</Applications>
+			<Name>MEGA</Name>
+		</Rule>
+		<Rule enabled="true">
+			<Action type="Proxy">101</Action>
+			<Applications>upc.exe; UplayWebCore.exe</Applications>
+			<Name>Ubisoft</Name>
 		</Rule>
 		<Rule enabled="true">
 			<Action type="Direct" />
